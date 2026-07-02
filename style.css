@@ -1,0 +1,14 @@
+body {
+    background-color: rgb(231, 210, 182);
+    margin-left: 50px;
+}
+
+h1 {
+    text-decoration: underline;
+    color: rgb(120, 11, 11);
+}
+
+img {
+    border-radius: 10px;
+}
+
